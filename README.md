@@ -31,4 +31,4 @@ Playwright · JavaScript · Node.js · SQL · Postman · GitHub Actions · Git �
 
 ### Links
 
-[Website](https://abhidot.pages.dev) · [LinkedIn](https://www.linkedin.com/in/abhishekweb3) · [X](https://x.com/abhidoteth)
+[Website](https://abhii.pages.dev) · [LinkedIn](https://www.linkedin.com/in/abhishekweb3) · [X](https://x.com/abhidoteth)
