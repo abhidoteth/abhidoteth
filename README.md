@@ -1,25 +1,30 @@
-## Hi, I'm Abhishek
+## Abhi Mishra
 
-**QA Engineer (Automation) | Web3 & DeFi QA | 3 years in testing**
+**Forward-Deployed Engineer | Web3 & DeFi QA | Playwright & AI QA**
 
-I test web apps, desktop apps, APIs and DeFi apps, and I automate the checks a team repeats every release.
+I have 3 years of product, QA automation and customer-engineering work across DeFi, trading, payments and AI SaaS. I work remotely, on IST (UTC+5:30).
+
+Open to **QA Automation Engineer (SDET)** roles.
+
+### What I test
+
+- Web3 and DeFi apps: wallet connections, swaps, lending and borrowing flows
+- SaaS products on web, macOS desktop and REST API, including roles and permissions
+- APIs, with Playwright Test in JavaScript, run in GitHub Actions
+- Data, with SQL checks that return the bad rows
 
 ### Projects
 
-| Repo | What it shows | Stack |
+| Repo | What it is | Stack |
 |---|---|---|
-| [sql-data-validation-tests](https://github.com/abhidoteth/sql-data-validation-tests) | 14 SQL data-quality checks, each proven against a planted defect; reporting queries that must reconcile | SQL (CTEs, window functions), SQLite |
-| [ai-qa-agents-demo](https://github.com/abhidoteth/ai-qa-agents-demo) | 25 API tests built from a role x action permission matrix (RBAC); PRs run only the affected tests | Playwright, JavaScript, GitHub Actions |
-| [playwright-api-tests](https://github.com/abhidoteth/playwright-api-tests) | 14 API tests on a public booking API; 4 API issues found | Playwright, JavaScript, GitHub Actions |
-
-Every repo runs in GitHub Actions on every push.
-
-### What I test
-- Web3 and DeFi apps: wallet connection, swaps, lending and perps
-- An AI workspace product: web app, macOS desktop app and REST API
-- Roles and permissions: who can see, edit and share what
+| [ai-qa-agents-demo](https://github.com/abhidoteth/ai-qa-agents-demo) | API tests for role-based permissions on a small demo app. Pull requests run only the tests they affect. | Playwright, JavaScript, GitHub Actions |
+| [playwright-api-tests](https://github.com/abhidoteth/playwright-api-tests) | API tests on a public booking API, run on every push and every day | Playwright, JavaScript, GitHub Actions |
+| [sql-data-validation-tests](https://github.com/abhidoteth/sql-data-validation-tests) | SQL data-quality checks. Each check is proven to catch a planted defect. | SQL, SQLite, Node |
 
 ### Tools
-Playwright · JavaScript · SQL · Postman · GitHub Actions · Git · Jira · Linear · MetaMask · Etherscan
 
-**Connect:** [LinkedIn](https://www.linkedin.com/in/abhishekweb3)
+Playwright · JavaScript · Node.js · SQL · Postman · GitHub Actions · Git · Jira · Linear · MetaMask · Etherscan
+
+### Links
+
+[Website](https://abhidot.pages.dev) · [LinkedIn](https://www.linkedin.com/in/abhishekweb3) · [X](https://x.com/abhidoteth)
